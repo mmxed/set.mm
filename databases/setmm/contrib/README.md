@@ -17,8 +17,9 @@ are never included in the released `set.mm`.
 
 The root `LICENSE` (CC0 1.0) covers set.mm. It does not cover a contrib file that
 states its own licence in its opening comment: MMXed milestones are shared under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the CC0
-exceptions listed in that comment. Keep the `Contributed by` tags.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the
+`Contributed by` tags. The [MMXed licence page](https://mmxed.com/pages/collab/license.md)
+says how to give credit and which parts are CC0.
 
 ## Verify
 
