@@ -10,12 +10,7 @@ $( Lie algebras: definition and defining laws.
    something adapted from it, keep the "Contributed by" tags, say that it comes
    from MMXed with a link to https://mmxed.com , link to the licence, and say
    whether you changed it.
-
-   Exceptions: material taken from set.mm, mission statements published on
-   MMXed before version 3 of its contributor terms (26-Dec-2026), and proofs
-   collected under versions 1 and 2 of those terms are in the public domain
-   under CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/ .  Please
-   keep their "Contributed by" tags too. $)
+$)
 
 $( Typesetting for the new symbol of this file. $)
 $( $t
