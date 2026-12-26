@@ -13,6 +13,13 @@ are never included in the released `set.mm`.
 - Each file is verified on its own. Label clashes between contrib files are not
   checked; resolve them when moving work to the main part or to a mathbox.
 
+## Licence
+
+The root `LICENSE` (CC0 1.0) covers set.mm. It does not cover a contrib file that
+states its own licence in its opening comment: MMXed milestones are shared under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the CC0
+exceptions listed in that comment. Keep the `Contributed by` tags.
+
 ## Verify
 
 From the repository root, with `metamath` and `metamath-knife` on the `PATH`:
